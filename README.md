@@ -1,16 +1,106 @@
-# React + Vite
+# 🎬 CineScope – Movie Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive movie discovery web application built with React that allows users to explore movies, search for titles, view movie details, and manage their favorite movies.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visit CineScope](https://movie-explorer-rho-neon.vercel.app/)
 
-## React Compiler
+## 📂 GitHub Repository
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+[View Source Code](https://github.com/roshansingh14566-rgb/Movie-Explorer)
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Movie Discovery:** Browse movies fetched from a REST API.
+- **Search:** Search for movies by title with debounced input.
+- **Pagination:** Load more movies without reloading the page.
+- **Movie Details:** View detailed information about individual movies.
+- **Favorites:** Add or remove movies from your favorites list.
+- **Persistent Storage:** Favorites remain saved using localStorage.
+- **Responsive Design:** Optimized for desktop, tablet, and mobile screens.
+- **Loading & Error States:** Handles loading, errors, and empty search results.
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript
+- Vite
+- Tailwind CSS
+- React Router DOM
+- REST API
+- Context API
+- localStorage
+- Git & GitHub
+- Vercel
+
+## 📡 API
+
+Movie data is fetched from:
+
+`https://api.testingapis.com/api/Movies`
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/roshansingh14566-rgb/Movie-Explorer.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd Movie-Explorer
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+### 5. Build for production
+
+```bash
+npm run build
+```
+
+## 📁 Project Structure
+
+```text
+Movie-Explorer/
+├── public/
+├── src/
+│   ├── components/
+│   ├── context/
+│   ├── hooks/
+│   ├── pages/
+│   ├── services/
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## 📸 Project Highlights
+
+CineScope provides a simple and interactive interface for discovering movies, exploring their details, and maintaining a personalized favorites list.
+
+## 👨‍💻 Author
+
+**Roshan Singh**
+
+GitHub: [roshansingh14566-rgb](https://github.com/roshansingh14566-rgb)
+
+---
+
+⭐ If you like this project, feel free to explore the repository!
